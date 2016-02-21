@@ -12,7 +12,9 @@ test {
          suites 'src/main/resources/testng.xml'
      }
  }
-6.Full vid tut -https://www.youtube.com/watch?v=krJCtAZ_to8
+
+6. IntelliJ to Gradle to Junit to Git tut  -https://www.youtube.com/watch?v=krJCtAZ_to8
+7. IntlliJ to Maven to WebDriver https://www.youtube.com/watch?v=VZxpv5l5JvY
 
 
 
