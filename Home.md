@@ -12,7 +12,7 @@ test {
          suites 'src/main/resources/testng.xml'
      }
  }
-6.
+6.Full vid tut -https://www.youtube.com/watch?v=krJCtAZ_to8
 
 
 
